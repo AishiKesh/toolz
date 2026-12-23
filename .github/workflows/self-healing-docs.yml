@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Self-Healing Docs Action
-        uses: YOUR_USERNAME/self-healing-docs@main
+        uses: AishiKesh/self-healing-docs@main
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           BASE_BRANCH: ${{ github.event.pull_request.base.ref }}
