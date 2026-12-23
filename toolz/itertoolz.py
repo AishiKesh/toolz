@@ -338,7 +338,7 @@ def tail(n, seq):
         return tuple(collections.deque(seq, n))
 
 
-def drop(n, seq):
+def drop(n, sequence):
     """ The sequence following the first n elements
 
     >>> list(drop(2, [10, 20, 30, 40, 50]))
@@ -348,7 +348,7 @@ def drop(n, seq):
         take
         tail
     """
-    return itertools.islice(seq, n, None)
+    return itertools.islice(sequence, n, None)
 
 
 def take_nth(n, seq):
